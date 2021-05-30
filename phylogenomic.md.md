@@ -1,4 +1,4 @@
-# taxonomic analysis for MAGs obtained from sponge-associated microorganisms.
+## taxonomic analysis for MAGs obtained from sponge-associated microorganisms.
 
 - taxonomic classification using gtdb-tk tool
 
